@@ -750,8 +750,8 @@ const goToStudio = () => {
           <span className="brand-symbol"><Music2 size={17} /></span>
           melody<span>mint.</span>
         </a>
-        <span>Made with a little love for sound.</span>
-        <span className="footer-credit">YOUR LITTLE AUDIO STUDIO © 2026</span>
+        <span>Made with a little love for sound. BY SEJAl</span>
+        <span className="footer-credit"> LITTLE AUDIO STUDIO © 2026</span>
       </footer>
     </div>
   )
